@@ -1,138 +1,119 @@
-<div align="center">
+# <p align="center">👋 Hi, I'm Haresh R</p>
 
-<!-- ========== HEADER ========== -->
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f2027,50:203a43,100:2c5364&height=200&section=header&text=Haresh%20R&fontSize=70&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Computer%20Science%20Student%20%7C%20AI%20%26%20Web3%20Developer&descAlignY=58&descSize=18" width="100%" />
+<p align="center">
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&height=200&section=header&text=Data%20Scientist&fontSize=40&fontAlignY=35&animation=fadeIn" />
+</p>
 
-<a href="https://github.com/haresh-r2103">
-  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=24&duration=3000&pause=800&color=36BCF7&center=true&vCenter=true&width=600&lines=Building+AI-driven+solutions;Web3+%26+Blockchain+Enthusiast;Avid+Leetcoder+%26+Problem+Solver;Algorithms+%7C+Scalable+Systems" alt="Typing SVG" />
-</a>
+<p align="center">
+  <img src="https://readme-typing-svg.herokuapp.com/?lines=Hi!+I'm+haresh-r2103+%F0%9F%91%8B&center=true&width=500&height=45">
+</p>
 
-<br/>
+---
 
-<a href="https://www.linkedin.com/in/hareshrajesh" target="_blank">
-  <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
-</a>
-<a href="mailto:haresh.r2103@gmail.com" target="_blank">
-  <img src="https://img.shields.io/badge/Gmail-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Gmail" />
-</a>
-<a href="https://www.instagram.com/hareshh_21/" target="_blank">
-  <img src="https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram" />
-</a>
-<a href="https://leetcode.com/haresh2103/" target="_blank">
-  <img src="https://img.shields.io/badge/LeetCode-FFA116?style=for-the-badge&logo=leetcode&logoColor=black" alt="LeetCode" />
-</a>
-<br/>
-<img src="https://komarev.com/ghpvc/?username=haresh-r2103&style=for-the-badge&color=36BCF7&label=PROFILE+VIEWS" alt="Profile views" />
+# 🎓 About Me
 
-</div>
+🎓 <em>✏️ A sentence about you and what you do.</em>
+🔐 <em>✏️ A sentence about you and what you do.</em>
+💡 <em>✏️ A sentence about you and what you do.</em>
 
-<br/>
+---
 
-<!-- ========== ABOUT ========== -->
-## <img src="https://media.giphy.com/media/mGcNjsfWAjY5AEZNw6/giphy.gif" width="28" /> About Me
+# 🚀 Projects
 
-```typescript
-const haresh = {
-  role:      "Computer Science Student",
-  focus:     ["Artificial Intelligence", "Web3 & Blockchain", "Scalable Systems"],
-  languages: ["C++", "Python", "JavaScript", "Dart"],
-  currently: "Building AI-driven solutions & optimizing complex problems",
-  mindset:   "Tech Explorer | Constant Learner | Innovation Seeker",
-};
-```
+* 🤖 **Jarvis AI Assistant**
+* 💻 <em>✏️ What you built and why it matters.</em>
+* 👁️ <em>✏️ What you built and why it matters.</em>
+* 🎬 **Movie Analysis Project**
 
-- 🎓 &nbsp;Computer Science student with a strong foundation in **algorithms & data structures**
-- 🚀 &nbsp;Exploring **AI/ML**, **Web3** and **blockchain** — from smart contracts to model deployment
-- 🔥 &nbsp;Consistent **LeetCode** problem solver, focused on clean and optimal solutions
-- 🛠️ &nbsp;Comfortable across the stack: **FastAPI**, **Node.js**, **Flutter**, **Firebase**, **MySQL**
-- 💡 &nbsp;Always open to collaborating on impactful open-source and AI projects
-- 📫 &nbsp;Reach me at **haresh.r2103@gmail.com**
+---
 
-<br/>
+# 🏆 Achievements
 
-<!-- ========== TECH STACK ========== -->
-## 🧰 Tech Stack
+* 🥈 <em>✏️ Say this in your own words.</em>
+* 🥈 <em>✏️ Say this in your own words.</em>
+* 🏅 <em>✏️ Say this in your own words.</em>
+* 🌍 <em>✏️ Say this in your own words.</em>
+* 🚀 Saarthi National Hackathon
 
-<div align="center">
+---
 
-**Languages**
+# 🌱 Open Source
 
-<img src="https://skillicons.dev/icons?i=cpp,python,js,dart,html,css,mysql&theme=dark" alt="Languages" />
+* 💖 GSSoC Contributor
+* 🎯 Hacktoberfest Contributor
+* 🔗 Open Source Connect
 
-**Frameworks & Libraries**
+---
 
-<img src="https://skillicons.dev/icons?i=fastapi,nodejs,flutter,firebase,tensorflow&theme=dark" alt="Frameworks" />
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/numpy/numpy-original.svg" height="48" alt="NumPy" />
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/pandas/pandas-original.svg" height="48" alt="Pandas" />
+# 👩‍💻 IEEE
 
-**Tools & Platforms**
+* 🌸 IEEE WIE Member
+* 🎤 Tech Event Organizer
 
-<img src="https://skillicons.dev/icons?i=git,github,vscode,pycharm,postman,linux&theme=dark" alt="Tools" />
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/jupyter/jupyter-original.svg" height="48" alt="Jupyter" />
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/kaggle/kaggle-original.svg" height="48" alt="Kaggle" />
+---
 
-</div>
+# 🧠 Skills
 
-<br/>
+* Python, C++, Java
+* <em>✏️ The tools you reach for, in a sentence.</em>
+* <em>✏️ The tools you reach for, in a sentence.</em>
+* HTML, CSS, JavaScript
+* Git, GitHub, Canva
 
-<!-- ========== GITHUB STATS ========== -->
-## 📊 GitHub Statistics
+---
 
-<div align="center">
+# 🔥 Badges
 
-<img height="165" src="https://github-readme-stats.vercel.app/api?username=haresh-r2103&show_icons=true&include_all_commits=true&count_private=true&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=36BCF7&icon_color=36BCF7&text_color=C9D1D9" alt="GitHub Stats" />
-<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs?username=haresh-r2103&layout=compact&langs_count=8&card_width=330&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=36BCF7&text_color=C9D1D9" alt="Top Languages" />
+![GSSoC](https://img.shields.io/badge/GSSoC-Contributor-ff69b4?style=for-the-badge)
+![Hacktoberfest](https://img.shields.io/badge/Hacktoberfest-Contributor-orange?style=for-the-badge)
+![AI](https://img.shields.io/badge/AI-Enthusiast-purple?style=for-the-badge)
 
-<br/><br/>
+---
 
-<img src="https://github-readme-streak-stats.herokuapp.com/?user=haresh-r2103&theme=tokyonight&hide_border=true&background=0D1117&stroke=36BCF7&ring=36BCF7&fire=FF6B6B&currStreakLabel=36BCF7" alt="GitHub Streak" />
+# 🌐 Connect With Me
 
-<br/><br/>
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-blue?style=for-the-badge\&logo=linkedin)](https://www.linkedin.com/in/your-handle)
+[![Portfolio](https://img.shields.io/badge/Portfolio-Visit-green?style=for-the-badge\&logo=google-chrome)](https://github.com/haresh-r2103)
 
-<img src="https://github-profile-trophy.vercel.app/?username=haresh-r2103&theme=tokyonight&no-frame=true&no-bg=true&column=7&margin-w=10&margin-h=10" alt="Trophies" />
+---
 
-</div>
+# 🎨 Fun Fact
 
-<br/>
+* 🎨 Painting & Sketching
+* 🏀 <em>✏️ Say this in your own words.</em>
 
-<!-- ========== LEETCODE ========== -->
-## 🧩 LeetCode Progress
+---
 
-<div align="center">
+✨ <em>✏️ Say this in your own words.</em>
 
-<img src="https://leetcard.jacoblin.cool/haresh2103?theme=nord&font=JetBrains%20Mono&ext=contest&border=0&radius=16" alt="LeetCode Stats" />
 
-</div>
 
-<br/>
+## 🌐 Socials:
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://linkedin.com/in/your-handle?) [![email](https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white)](mailto:you@example.com) [![Instagram](https://img.shields.io/badge/Instagram-%23E4405F.svg?logo=Instagram&logoColor=white)](https://instagram.com/satnova_2017) [![X](https://img.shields.io/badge/X-black.svg?logo=X&logoColor=white)](https://x.com/AasthaY48535740) 
 
-<!-- ========== ACTIVITY ========== -->
-## 📈 Contribution Activity
+# 💻 Tech Stack:
+![C](https://img.shields.io/badge/c-%2300599C.svg?style=for-the-badge&logo=c&logoColor=white) ![C++](https://img.shields.io/badge/c++-%2300599C.svg?style=for-the-badge&logo=c%2B%2B&logoColor=white) ![CSS3](https://img.shields.io/badge/css3-%231572B6.svg?style=for-the-badge&logo=css3&logoColor=white) ![JavaScript](https://img.shields.io/badge/javascript-%23323330.svg?style=for-the-badge&logo=javascript&logoColor=%23F7DF1E) ![HTML5](https://img.shields.io/badge/html5-%23E34F26.svg?style=for-the-badge&logo=html5&logoColor=white) ![Java](https://img.shields.io/badge/java-%23ED8B00.svg?style=for-the-badge&logo=openjdk&logoColor=white) ![Python](https://img.shields.io/badge/python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54) ![MySQL](https://img.shields.io/badge/mysql-4479A1.svg?style=for-the-badge&logo=mysql&logoColor=white) ![Canva](https://img.shields.io/badge/Canva-%2300C4CC.svg?style=for-the-badge&logo=Canva&logoColor=white) ![Figma](https://img.shields.io/badge/figma-%23F24E1E.svg?style=for-the-badge&logo=figma&logoColor=white) ![NumPy](https://img.shields.io/badge/numpy-%23013243.svg?style=for-the-badge&logo=numpy&logoColor=white) ![Matplotlib](https://img.shields.io/badge/Matplotlib-%23ffffff.svg?style=for-the-badge&logo=Matplotlib&logoColor=black) ![Pandas](https://img.shields.io/badge/pandas-%23150458.svg?style=for-the-badge&logo=pandas&logoColor=white) ![GitHub](https://img.shields.io/badge/github-%23121011.svg?style=for-the-badge&logo=github&logoColor=white) ![Git](https://img.shields.io/badge/git-%23F05033.svg?style=for-the-badge&logo=git&logoColor=white)
+# 📊 GitHub Stats:
+![](https://github-readme-stats.shion.dev/api?username=haresh-r2103&theme=shadow_blue&hide_border=false&include_all_commits=true&count_private=true)<br/>
+![](https://streak-stats.demolab.com/?user=haresh-r2103&theme=shadow_blue&hide_border=false)<br/>
+![](https://github-readme-stats.shion.dev/api/top-langs/?username=haresh-r2103&theme=shadow_blue&hide_border=false&include_all_commits=true&count_private=true&layout=compact)
 
-<div align="center">
 
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=haresh-r2103&bg_color=0D1117&color=36BCF7&line=36BCF7&point=FFFFFF&area=true&area_color=36BCF7&hide_border=true&custom_title=Contribution%20Graph" alt="Activity Graph" width="100%" />
+## 🏆 GitHub Trophies
 
-</div>
+![](https://github-profile-trophy-chi-ten.vercel.app/?username=haresh-r2103&theme=darkhub&no-frame=false&no-bg=true&margin-w=4)
 
-<br/>
+### ✍️ Random Dev Quote
+![](https://quotes-github-readme.vercel.app/api?type=horizontal&theme=radical)
 
-<!-- ========== FOOTER ========== -->
-<div align="center">
+### 🔝 📈 Contribution Activity
 
-### 💬 Let's build something great together
+![Aastha's Contribution Activity](https://www.gitskins.com/api/section/heatmap?username=haresh-r2103&theme=github-dark&mode=dark)
+---
+[![](https://visitcount.itsvg.in/api?id=haresh-r2103&icon=0&color=0)](https://visitcount.itsvg.in)
 
-<a href="https://www.linkedin.com/in/hareshrajesh" target="_blank">
-  <img src="https://img.shields.io/badge/Connect%20on%20LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
-</a>
-<a href="mailto:haresh.r2103@gmail.com" target="_blank">
-  <img src="https://img.shields.io/badge/Send%20an%20Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" />
-</a>
 
-<br/><br/>
+![LeetCode Stats](https://leetcard.jacoblin.cool/Ta8jAiAJmV)
+[![LeetCode](https://img.shields.io/badge/LeetCode-Visit%20Profile-orange)](https://leetcode.com/Ta8jAiAJmV/)
 
-<i>⭐ From <a href="https://github.com/haresh-r2103">haresh-r2103</a> — thanks for stopping by!</i>
-
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:2c5364,50:203a43,100:0f2027&height=120&section=footer" width="100%" />
-
-</div>
+<p align="center"><sub>Haresh R · <a href="https://www.gitskins.com/readme-generator?template=community-light-one-vkwm">Light one</a> template by <a href="https://www.gitskins.com/creators/aastha-yadav2">@aastha-yadav2</a> · generated with <a href="https://www.gitskins.com/readme-generator">GitSkins</a></sub></p>
