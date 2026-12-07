@@ -116,7 +116,3 @@
 <p align="center">
   ✨ <i>Always learning, always building — let's connect and create something impactful!</i> ✨
 </p>
-
-<p align="center">
-  <img src="https://visitcount.itsvg.in/api?id=haresh-r2103&icon=0&color=0" alt="Visitor count" />
-</p>
