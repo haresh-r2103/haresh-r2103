@@ -3,7 +3,7 @@
 </p>
 
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&center=true&vCenter=true&width=600&height=45&lines=Hi!+I'm+Haresh+R+%F0%9F%91%8B;Computer+Science+Student;Web3+%7C+Blockchain+%7C+AI+Enthusiast;Avid+Leetcoder+%26+Problem+Solver" alt="Typing SVG" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&center=true&vCenter=true&width=600&height=45&lines=Hi!+I'm+Haresh+R+%F0%9F%91%8B;Computer+Science+Student;LLMs+%7C+RAG+%7C+Web3+%7C+Blockchain;Avid+Leetcoder+%26+Problem+Solver" alt="Typing SVG" />
 </p>
 
 <p align="center">
@@ -20,6 +20,7 @@
 - 🎓 Computer Science student passionate about **AI, algorithms and scalable systems**
 - 🚀 Exploring **Web3 and blockchain** alongside AI-driven development
 - 🛠️ Building **AI-driven solutions** and optimizing complex problems
+- 🤖 Working with **LLMs** and **RAG (Retrieval-Augmented Generation)** pipelines
 - 🔥 Avid **Leetcoder** — I enjoy breaking down hard problems into clean, efficient solutions
 - 💻 Proficient in **C++** and **Python**
 - 🌍 Tech Explorer · Constant Learner · Innovation Seeker
@@ -59,6 +60,8 @@
 
 **Data & AI**
 
+![LLM](https://img.shields.io/badge/LLMs-412991?style=for-the-badge&logo=openai&logoColor=white)
+![RAG](https://img.shields.io/badge/RAG-1C3C3C?style=for-the-badge&logo=langchain&logoColor=white)
 ![NumPy](https://img.shields.io/badge/numpy-%23013243.svg?style=for-the-badge&logo=numpy&logoColor=white)
 ![Jupyter](https://img.shields.io/badge/jupyter-%23FA0F00.svg?style=for-the-badge&logo=jupyter&logoColor=white)
 ![Kaggle](https://img.shields.io/badge/Kaggle-035a7d?style=for-the-badge&logo=kaggle&logoColor=white)
