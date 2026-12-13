@@ -50,6 +50,7 @@
 ![HTML5](https://img.shields.io/badge/html5-%23E34F26.svg?style=for-the-badge&logo=html5&logoColor=white)
 ![CSS3](https://img.shields.io/badge/css3-%231572B6.svg?style=for-the-badge&logo=css3&logoColor=white)
 ![MySQL](https://img.shields.io/badge/mysql-4479A1.svg?style=for-the-badge&logo=mysql&logoColor=white)
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white)
 
 **Frameworks & Platforms**
 
@@ -57,11 +58,15 @@
 ![NodeJS](https://img.shields.io/badge/node.js-6DA55F?style=for-the-badge&logo=node.js&logoColor=white)
 ![Flutter](https://img.shields.io/badge/Flutter-%2302569B.svg?style=for-the-badge&logo=Flutter&logoColor=white)
 ![Firebase](https://img.shields.io/badge/firebase-%23039BE5.svg?style=for-the-badge&logo=firebase)
+![Supabase](https://img.shields.io/badge/Supabase-3FCF8E?style=for-the-badge&logo=supabase&logoColor=black)
+![Gmail API](https://img.shields.io/badge/Gmail_API-EA4335?style=for-the-badge&logo=gmail&logoColor=white)
 
 **Data & AI**
 
 ![LLM](https://img.shields.io/badge/LLMs-412991?style=for-the-badge&logo=openai&logoColor=white)
 ![RAG](https://img.shields.io/badge/RAG-1C3C3C?style=for-the-badge&logo=langchain&logoColor=white)
+![Claude API](https://img.shields.io/badge/Claude_API-D97757?style=for-the-badge&logo=anthropic&logoColor=white)
+![Sentence Transformers](https://img.shields.io/badge/Sentence_Transformers-FFD21E?style=for-the-badge&logo=huggingface&logoColor=black)
 ![NumPy](https://img.shields.io/badge/numpy-%23013243.svg?style=for-the-badge&logo=numpy&logoColor=white)
 ![Jupyter](https://img.shields.io/badge/jupyter-%23FA0F00.svg?style=for-the-badge&logo=jupyter&logoColor=white)
 ![Kaggle](https://img.shields.io/badge/Kaggle-035a7d?style=for-the-badge&logo=kaggle&logoColor=white)
@@ -70,7 +75,27 @@
 
 ![Git](https://img.shields.io/badge/git-%23F05033.svg?style=for-the-badge&logo=git&logoColor=white)
 ![GitHub](https://img.shields.io/badge/github-%23121011.svg?style=for-the-badge&logo=github&logoColor=white)
+![Pytest](https://img.shields.io/badge/Pytest-0A9EDC?style=for-the-badge&logo=pytest&logoColor=white)
+![uv](https://img.shields.io/badge/uv-261230?style=for-the-badge&logo=uv&logoColor=white)
 ![PyCharm](https://img.shields.io/badge/pycharm-143?style=for-the-badge&logo=pycharm&logoColor=black&color=black&labelColor=green)
+
+---
+
+## 🧠 Skills From My Projects
+
+**🔎 [DevDocs Copilot](https://github.com/haresh-r2103/devdocs-copilot)** — question answering over the FastAPI and Pydantic docs
+
+- **Hybrid search:** BM25 and embeddings combined with reciprocal rank fusion, plus cross-encoder reranking
+- **Retrieval evaluation:** Hit@5 and MRR on a labelled question set, with a held-out test split. Hybrid search reached **83.7% Hit@5**, against 77.6% for BM25 alone, and reranking raised it to **89.8%**
+- **Grounded generation:** LLM answers that cite their sources and decline when the docs don't cover the question
+- **Data preparation:** heading-aware, token-limited chunking of Markdown
+
+**📬 [AI Customer Support](https://github.com/haresh-r2103/ai-customer-support)** — a Gmail support inbox assistant *(in progress)*
+
+- **API integration:** Gmail API with OAuth 2.0, email threading and MIME parsing
+- **Reliable background processing:** polling worker with limited retries and protection against duplicate replies
+- **Database design:** PostgreSQL schema, constraints, upserts and migrations with Supabase
+- **Email safety:** auto-reply loop prevention using RFC 3834 headers
 
 ---
 
